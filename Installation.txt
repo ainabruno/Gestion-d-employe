@@ -1,0 +1,74 @@
+1. fait extraction de ce fichier zip GestEmploye.zip
+
+2. Cote Backend :
+ cd backend
+ npm install
+ npx nodemon server.js ou node server.js (Pour lancer le cote backend)
+
+ comme ca :
+    PS C:\Intel\Lops\Projet M2\React_Native1\React_Native\GestEmploye> cd .\backend\
+    PS C:\Intel\Lops\Projet M2\React_Native1\React_Native\GestEmploye\backend> npx nodemon server.js 
+    [nodemon] 3.1.14
+    [nodemon] to restart at any time, enter `rs`
+    [nodemon] watching path(s): *.*
+    [nodemon] watching extensions: js,mjs,cjs,json
+    [nodemon] starting `node server.js`
+    🚀 Serveur démarré sur http://localhost:3000
+    ✅ Connecté à PostgreSQL local
+
+3. Cote Frontend : GestEmploye>
+ npm install 
+ npm start
+
+ comme ca :
+    PS C:\Intel\Lops\Projet M2\React_Native1\React_Native\GestEmploye> npm start
+
+    > gestemploye@1.0.0 start
+    > expo start
+
+    Starting project at C:\Intel\Lops\Projet M2\React_Native1\React_Native\GestEmploye
+    Starting Metro Bundler
+    The following packages should be updated for best compatibility with the installed expo version:
+    react-native-svg@15.15.3 - expected version: 15.12.1
+    Your project may not work correctly until you install the expected versions of the packages.
+    ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
+    █ ▄▄▄▄▄ █▄▄▄ ▀ ▀█▄█ ▄▄▄▄▄ █
+    █ █   █ ██▄▀ █  ▀▀█ █   █ █
+    █ █▄▄▄█ ██▀▄ ▄███▀█ █▄▄▄█ █
+    █▄▄▄▄▄▄▄█ ▀▄█ ▀▄█▄█▄▄▄▄▄▄▄█
+    █▄▄▀ ▄▀▄▀▀▄▀█▄▀█▀▀█▄█▀█▀▀▄█
+    █ ▄▄█▀▀▄▀▀▄██▄▄▄▄▀▀███▄▀▀ █
+    █▀▀  ▄▄▄▄▀▄ █▀█▄▀█ ▄▀▀█▀ ██
+    █ ▄▀▀▀█▄▄▄█▀█▀▄▀ ▄▀ ██▄▀  █
+    █▄█▄███▄▄▀ █ ▄▄ █ ▄▄▄  ▄▀▄█
+    █ ▄▄▄▄▄ ██  ▀▄  █ █▄█ ███ █
+    █ █   █ █  ▀▄ ▀█▄ ▄  ▄ █▀▀█
+    █ █▄▄▄█ █▀ ▀ ▀█▄ ▄█▀▀▄█   █
+    █▄▄▄▄▄▄▄█▄█▄▄██▄▄▄▄█▄▄███▄█
+
+    › Metro waiting on exp://192.168.88.11:8081
+    › Scan the QR code above with Expo Go (Android) or the Camera app (iOS)
+
+    › Web is waiting on http://localhost:8081
+
+    › Using Expo Go
+    › Press s │ switch to development build
+
+    › Press a │ open Android
+    › Press w │ open web
+
+    › Press j │ open debugger
+    › Press r │ reload app
+    › Press m │ toggle menu
+    › shift+m │ more tools
+    › Press o │ open project code in your editor
+
+    › Press ? │ show all commands
+
+    Logs for your project will appear below. Press Ctrl+C to exit.
+    › Open in the web browser...
+    › Press ? │ show all commands
+    Web Bundled 1698ms index.js (1061 modules)
+    LOG  [web] Logs will appear in the browser console
+ 
+ 
